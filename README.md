@@ -17,6 +17,10 @@ This repository contains the analysis for my Master of Data Science (MDS) thesis
 
 ![Share of each sector's projects by lead funder](results/figures/funders.png)
 
+**Fashion research draws on a wider mix of disciplines.** Engineering accounts for 53% of fashion projects, against 73% in construction. Fashion has larger shares of chemical engineering, business and computer science. The same pattern holds within the two largest funders, Innovate UK and EPSRC, so it is not only down to who funds the work.
+
+![Disciplines of funded projects in each sector](results/figures/disciplines_funded.png)
+
 **Construction gets more per project, but the gap is small.** The difference is statistically significant (Mann-Whitney U, p = .041), but the effect is small (r = .12).
 
 **Fashion research is less visible in journals.** 68% of its outputs are grey literature, such as talks, reports and media, against 44% in construction. Judging the sector on journal papers alone would miss most of what it produces.
@@ -50,6 +54,7 @@ All of these tests are one-sided.
 - **A few projects produce most of the outputs.** One project accounts for 39% of fashion's outputs, counting talks and media, and three account for 65%. The output tests treat each output as independent, so those two results are less certain than their p-values suggest.
 - **Outputs are mostly self-reported** by the researchers, so the counts partly reflect how carefully each project reports.
 - **Keyword searches miss things**, especially projects that do not describe themselves as circular economy research.
+- **Disciplines were mostly assigned by a text classifier.** Design subjects count as engineering, so fashion's engineering share may be overstated.
 - **It only covers UKRI funding**, not private, charity or most international funding.
 - **44 of the 322 project records have no funding value**, so they are left out of the funding figures.
 - **Nine projects belong to both sectors** and are counted in each.

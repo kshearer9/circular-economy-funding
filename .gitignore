@@ -1,0 +1,13 @@
+.DS_Store
+.Rhistory
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Full dataset, which must not be published
+*_final.csv
+*_final.xlsx
+*_review.xlsx
+*.db

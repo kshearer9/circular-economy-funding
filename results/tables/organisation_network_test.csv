@@ -1,0 +1,4 @@
+Hypothesis,Metric,Fashion and Textiles,Construction and Demolition,Observed Difference,95% Lower Bound (one-sided),Jackknife SE,p (one-sided),Primary
+H3a (organisation network),pct_connected,45.8333,56.0,10.1667,-12.1976,13.5965,0.2681,False
+H3a (organisation network),avg_degree,4.05,1.8171,-2.2329,-7.8811,3.4339,0.6422,True
+H3a (organisation network),density,0.034,0.0104,-0.0236,-0.0701,0.0282,0.89,False

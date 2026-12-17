@@ -1,0 +1,447 @@
+sector,project_id,organisation_id,organisation,organisation_type,role,city,country,lat,lon
+fashion_textiles,0065B8C5-C959-4DCB-BC48-4850E0852D57,ror:024mrxd33,University of Leeds,education,lead,Leeds,GB,53.79648,-1.54785
+fashion_textiles,010C5CBC-D3DE-4EED-8C75-DA5EDFA7CB20,local:circulariti,Circulariti Ltd,company,lead,,,,
+fashion_textiles,01BD79F0-409F-4A26-A744-85189BD46C84,ror:05t1h8f27,University of Huddersfield,education,lead,Huddersfield,GB,53.64904,-1.78416
+fashion_textiles,02BA6D84-EB1B-4D83-B932-93B454471E71,local:struclock,Struclock Limited,company,lead,,,,
+fashion_textiles,03725B60-451D-4396-9464-550E34D7E0C2,local:circular-textiles-foundation,Circular Textiles Foundation,nonprofit,lead,,,,
+fashion_textiles,03725B60-451D-4396-9464-550E34D7E0C2,local:university-arts-london,University of Arts London,education,participant,,,,
+fashion_textiles,03CDBC64-A89F-48D1-BACD-E6C5885539A1,ror:024mrxd33,University of Leeds,education,lead,Leeds,GB,53.79648,-1.54785
+fashion_textiles,0500AC4B-C4BA-4354-99B6-9C2B601039ED,ror:02wn5qz54,University of St Andrews,education,lead,St Andrews,GB,56.33871,-2.79902
+fashion_textiles,070B845C-C0F0-4E3C-A1C1-E01F34F87DA6,local:radiant-matter,Radiant Matter Ltd,company,lead,,,,
+fashion_textiles,07B5A5C2-27B8-4486-9102-F8BF8EBF1B6C,ror:00dn4t376,Brunel University of London,education,lead,London,GB,51.50853,-0.12574
+fashion_textiles,07B5A5C2-27B8-4486-9102-F8BF8EBF1B6C,ror:041kmwe10,Imperial College London,education,participant,London,GB,51.50853,-0.12574
+fashion_textiles,0A240AEF-71D9-46DE-8712-FC423F45D286,local:university-arts-london,University of Arts London,education,lead,,,,
+fashion_textiles,0DF40B78-263A-407E-A86A-2531652A3A7A,ror:04vg4w365,Loughborough University,education,lead,Loughborough,GB,52.76667,-1.2
+fashion_textiles,0E61528B-FB5E-4BE0-84E9-CB3BCC01E131,ror:0220mzb33,King's College London,education,lead,London,GB,51.50853,-0.12574
+fashion_textiles,0E856C68-BB02-4EC8-B7F3-0255F2C2412C,local:zori-tex,Zori Tex Ltd,company,lead,,,,
+fashion_textiles,10AC7C34-AB3A-4D4E-9474-D04212293C39,local:in-theboxcouk,In-THEBOX.CO.UK Limited,company,lead,,,,
+fashion_textiles,129207AC-761F-4FAF-8B49-6B2CC7C939B4,ror:0312pnr83,De Montfort University,education,lead,Leicester,GB,52.6386,-1.13169
+fashion_textiles,13F9858E-C713-4B46-8A9E-23DB67471417,local:petit-pli,Petit Pli Limited,company,lead,,,,
+fashion_textiles,17A973EF-CD1B-4EC6-BD26-7045A2B068A7,local:brand-conscience,Brand Conscience Ltd,company,lead,,,,
+fashion_textiles,17F2A81F-C8A2-49CB-859C-9158E73CE164,local:in-cycle,In-Cycle Ltd,company,lead,,,,
+fashion_textiles,1973AE45-AD88-418D-975C-B2DC9443E882,local:university-arts-london,University of Arts London,education,lead,,,,
+fashion_textiles,1B03B4B9-DF22-4BA8-B46E-9D2007519887,ror:041kmwe10,Imperial College London,education,lead,London,GB,51.50853,-0.12574
+fashion_textiles,1DAD2418-2CC3-4BCF-BB85-7312B51810AC,local:luxe-within,The Luxe Within Ltd,company,lead,,,,
+fashion_textiles,1DDC2707-B0B1-4EB5-9852-363D10DDFB75,local:jwel,Jwel Ltd,company,lead,,,,
+fashion_textiles,1DE9FF5E-58DA-4467-8D38-D6128F7F7B0C,local:zori-tex,Zori Tex Ltd,company,lead,,,,
+fashion_textiles,1F38B034-E053-4486-A1C7-63A9A8D55E82,ror:049e6bc10,Northumbria University,education,lead,Newcastle upon Tyne,GB,54.97328,-1.61396
+fashion_textiles,20DC2303-59A7-41DD-B976-19512E53CD4D,ror:0524sp257,University of Bristol,education,lead,Bristol,GB,51.45523,-2.59665
+fashion_textiles,20E8C47E-4975-4433-B6CC-F7F05FBA3FAE,local:alpaca-fashion-company,Alpaca Fashion Company Limited,company,lead,,,,
+fashion_textiles,21999D8F-9CFD-43DF-9B2F-7DA07A50E529,local:gen-2-carbon,Gen 2 Carbon Limited,company,lead,,,,
+fashion_textiles,24F59F17-63EC-45F1-B774-71B28DEEE002,local:helix8,Helix8 Ltd,company,lead,,,,
+fashion_textiles,256FFE0D-2885-4ED1-8BA5-310059F45469,ror:027m9bs27,University of Manchester,education,lead,Manchester,GB,53.48095,-2.23743
+fashion_textiles,26908EF9-998E-4C8B-83BB-0BC8FD3BC622,ror:02jx3x895,University College London,education,lead,London,GB,51.50853,-0.12574
+fashion_textiles,27299022-D61B-401E-A341-C00BEBAEA36F,local:qsa-partners,Qsa Partners LLP,company,lead,,,,
+fashion_textiles,27299022-D61B-401E-A341-C00BEBAEA36F,ror:02zsz8156,British Fashion Council,nonprofit,participant,London,GB,51.50853,-0.12574
+fashion_textiles,27299022-D61B-401E-A341-C00BEBAEA36F,local:fashion-textile-association,UK Fashion and Textile Association Ltd,company,participant,,,,
+fashion_textiles,27299022-D61B-401E-A341-C00BEBAEA36F,ror:03yghzc09,University of Exeter,education,participant,Exeter,GB,50.7236,-3.52751
+fashion_textiles,29080695-F33B-49C9-A439-D0E600AE10EE,local:struclock,Struclock Limited,company,lead,,,,
+fashion_textiles,2BF9E051-35B1-415C-8F33-36EED7A12DEA,local:sensory-design-technology,Sensory Design & Technology Ltd,company,lead,,,,
+fashion_textiles,2BF9E051-35B1-415C-8F33-36EED7A12DEA,local:anchored-in,Anchored in Ltd.,company,participant,,,,
+fashion_textiles,2BF9E051-35B1-415C-8F33-36EED7A12DEA,local:imagination-factory,The Imagination Factory Limited,company,participant,,,,
+fashion_textiles,2E8BDF6B-DE90-49C6-8FBF-B332B517F3F9,ror:04mghma93,Heriot-Watt University,education,lead,Edinburgh,GB,55.95206,-3.19648
+fashion_textiles,2F5C1FFE-466E-4CDA-B1C9-EE5CD055CA98,ror:0312pnr83,De Montfort University,education,lead,Leicester,GB,52.6386,-1.13169
+fashion_textiles,31D3D9C3-1F84-41A2-A622-888F79EFE238,local:university-arts-london,University of Arts London,education,lead,,,,
+fashion_textiles,33C60169-D626-476A-A48A-388FDCD5ABC3,local:pip-henry-pvt,Pip and Henry Pvt. Ltd.,company,lead,,,,
+fashion_textiles,3517EE45-F2B0-4295-9AD5-AC7B98633245,ror:041kmwe10,Imperial College London,education,lead,London,GB,51.50853,-0.12574
+fashion_textiles,3583BF48-1B03-4E10-802D-A491DE3904D7,local:icaruus,Icaruus Limited,company,lead,,,,
+fashion_textiles,35E62F7D-B5D4-4C45-9955-93DF80D7EB64,local:steamology-motion,Steamology Motion Limited,company,lead,,,,
+fashion_textiles,3719931D-8979-462C-ACAB-D67CFF3A818D,local:university-arts-london,University of Arts London,education,lead,,,,
+fashion_textiles,38972648-3DEA-48D8-9686-ADC5B53F0052,local:zori-tex,Zori Tex Ltd,company,lead,,,,
+fashion_textiles,3ADF19AC-FFB9-4FC1-9514-AA0929249050,local:sara-sarah-smart-textile-design,Sara + Sarah Smart Textile Design LLP,company,lead,,,,
+fashion_textiles,3CE1A08B-FE2F-4AC5-9EDE-291C93CE95E6,local:cu-services,Cu Services Limited,company,lead,,,,
+fashion_textiles,43262BF7-ABD5-404F-992C-83ED2B58D99E,local:material-cultures,Material Cultures Ltd,company,lead,,,,
+fashion_textiles,447C62FB-9499-4008-B29B-15C2D6CABF4A,ror:01ee9ar58,University of Nottingham,education,lead,Nottingham,GB,52.9536,-1.15047
+fashion_textiles,447C62FB-9499-4008-B29B-15C2D6CABF4A,local:b-m-longworth-edgworth,B. & M. Longworth (Edgworth) Limited,company,participant,,,,
+fashion_textiles,4909BA7C-F175-44E7-8A85-CEE85E2E588E,ror:01egahc47,Royal College of Art,education,lead,London,GB,51.50853,-0.12574
+fashion_textiles,4D0C9A9C-4BB8-45FD-9415-FCE5E0FA5409,ror:024mrxd33,University of Leeds,education,lead,Leeds,GB,53.79648,-1.54785
+fashion_textiles,4EDEBFCB-8D43-484E-BD7D-C3422A16E2AF,local:epona,Epona Ltd,company,lead,,,,
+fashion_textiles,4EDEBFCB-8D43-484E-BD7D-C3422A16E2AF,local:nus-services,NUS Services Limited,company,participant,,,,
+fashion_textiles,4EDEBFCB-8D43-484E-BD7D-C3422A16E2AF,ror:00vs8d940,University of Bradford,education,participant,Bradford,GB,53.79391,-1.75206
+fashion_textiles,51364263-893D-4DCD-B86F-99EDC840BACB,local:fibre-lab-collective,Fibre Lab Collective Ltd,company,lead,,,,
+fashion_textiles,5B1C8E85-24BA-4488-AEE9-8FAC92B7BEDC,ror:00dn4t376,Brunel University of London,education,lead,London,GB,51.50853,-0.12574
+fashion_textiles,5C28454B-EA03-497A-A1CB-E758BFAAAA57,ror:01yp9g959,University of Ulster,education,lead,Coleraine,GB,55.13333,-6.66667
+fashion_textiles,5CA7C1F7-54F3-46A9-80D0-6C842824E376,ror:0312pnr83,De Montfort University,education,lead,Leicester,GB,52.6386,-1.13169
+fashion_textiles,5FCAA9DA-53A4-4E49-A719-1474C7BF4B5B,local:a-state-nature,A State of Nature Ltd,company,lead,,,,
+fashion_textiles,5FCAA9DA-53A4-4E49-A719-1474C7BF4B5B,local:again-again,Again Again Ltd,company,participant,,,,
+fashion_textiles,61589DB4-65DF-4CB8-B90E-90E5C96EF9B5,ror:027m9bs27,University of Manchester,education,lead,Manchester,GB,53.48095,-2.23743
+fashion_textiles,63625390-D7EB-4B29-ABAF-993E496F7A0F,local:zori-tex,Zori Tex Ltd,company,lead,,,,
+fashion_textiles,63625390-D7EB-4B29-ABAF-993E496F7A0F,ror:013meh722,University of Cambridge,education,participant,Cambridge,GB,52.2,0.11667
+fashion_textiles,63625390-D7EB-4B29-ABAF-993E496F7A0F,local:tuv-sud,TUV Sud Limited,company,participant,,,,
+fashion_textiles,65DE4B3E-97AB-433D-B134-DB6C64C71FB7,local:acs-clothing,Acs Clothing Limited,company,lead,,,,
+fashion_textiles,6C179F1D-162F-4178-88CB-E968BA798F4F,local:zori-tex,Zori Tex Ltd,company,lead,,,,
+fashion_textiles,6E0A3DD5-5715-43D9-8098-4B0459269B88,local:osmose-studio,Osmose Studio Ltd,company,lead,,,,
+fashion_textiles,6EB2B267-57D1-4B52-A192-AC043110D425,local:herd-acoustics,Herd Acoustics Limited,company,lead,,,,
+fashion_textiles,6EECB3E6-7101-425D-B6E6-3A6AF66C8CD8,local:project-blu,Project Blu Ltd,company,lead,,,,
+fashion_textiles,704F2E29-B301-4D05-A19D-203FF688D475,local:university-arts-london,University of Arts London,education,lead,,,,
+fashion_textiles,70BFFAA9-8E38-4BD1-A0C6-29949EA3D5C2,local:stitch-company-keighley,The Stitch Company (Keighley) Limited,company,lead,,,,
+fashion_textiles,7143B08C-FF3F-49F1-80A6-E013EFC3C9AD,local:naru-studios,Naru Studios Ltd,company,lead,,,,
+fashion_textiles,75534307-0992-48A5-A7C0-30C232C1FE0E,local:suss-fabrics,SÜSS Fabrics Ltd,company,lead,,,,
+fashion_textiles,75534307-0992-48A5-A7C0-30C232C1FE0E,ror:00vs8d940,University of Bradford,education,participant,Bradford,GB,53.79391,-1.75206
+fashion_textiles,75BCB9CC-B42E-4AE1-92E7-ECC1AFEBB933,local:charwood,Charwood Limited,company,lead,,,,
+fashion_textiles,7663C50B-B863-4118-93EE-64B97D0C8648,ror:027m9bs27,University of Manchester,education,lead,Manchester,GB,53.48095,-2.23743
+fashion_textiles,77D8681F-2F57-4E86-AFD0-F15FEF67F6E2,ror:049e6bc10,Northumbria University,education,lead,Newcastle upon Tyne,GB,54.97328,-1.61396
+fashion_textiles,7A8ADFDA-F313-4685-BBA0-AA79604B5DF5,local:ruby-moon-design-community-interest-company,Ruby Moon Design Community Interest Company,company,lead,,,,
+fashion_textiles,7B0762D9-8AFA-40BA-B51C-AE688B0C09F6,local:sparxell,Sparxell UK Limited,company,lead,,,,
+fashion_textiles,7B4472AC-28E1-4381-BE3F-7BDE65509377,local:madeby-planet-earth,Madeby Planet Earth Ltd,company,lead,,,,
+fashion_textiles,7B9869FC-51D6-4F6A-84A9-8ED23C03E420,ror:04vg4w365,Loughborough University,education,lead,Loughborough,GB,52.76667,-1.2
+fashion_textiles,7D2E428A-30E5-4DC8-9689-36417765C621,ror:01egahc47,Royal College of Art,education,lead,London,GB,51.50853,-0.12574
+fashion_textiles,7DABEDB2-BF3C-4C5F-BE13-7E0B5B18D844,local:elv-denim,E.L.V. Denim Limited,company,lead,,,,
+fashion_textiles,81C5AA27-CD53-4D9A-9121-6FF939C832D3,local:dot-homo,Dot Homo Ltd,company,lead,,,,
+fashion_textiles,82B4EE57-1CED-4D48-B5BC-DA4CDCB1E15D,local:satatland,Satatland Ltd,company,lead,,,,
+fashion_textiles,82B4EE57-1CED-4D48-B5BC-DA4CDCB1E15D,local:terra-further,Terra Further Ltd,company,participant,,,,
+fashion_textiles,8500248D-5447-4033-8425-506C4BCAA7CB,local:marks-spencer,Marks and Spencer P.L.C.,company,lead,,,,
+fashion_textiles,8500248D-5447-4033-8425-506C4BCAA7CB,ror:013meh722,University of Cambridge,education,participant,Cambridge,GB,52.2,0.11667
+fashion_textiles,86AA70E9-E7AB-4DD5-9309-082AEA90DABA,local:lnhd,Lnhd Ltd.,company,lead,,,,
+fashion_textiles,87CF23BE-1D69-4579-8DEB-21CEB3B1A9CE,local:roundrack,Roundrack Limited,company,lead,,,,
+fashion_textiles,87CF23BE-1D69-4579-8DEB-21CEB3B1A9CE,ror:01egahc47,Royal College of Art,education,participant,London,GB,51.50853,-0.12574
+fashion_textiles,89724449-46F2-4D90-A2EE-BC2FC8CB0647,local:circkitai,CIRCKIT.AI Ltd,company,lead,,,,
+fashion_textiles,8986DC4E-785F-4E46-99C6-7DD4D12875F6,local:library-things,Library of Things,unknown,lead,,,,
+fashion_textiles,89B0D089-F608-4761-B1BD-54718C27F888,local:birl-technology,Birl Technology Ltd,company,lead,,,,
+fashion_textiles,8B7C911A-E593-4302-8935-56C760AABE64,local:in-theboxcouk,In-THEBOX.CO.UK Limited,company,lead,,,,
+fashion_textiles,8B8A3645-897F-4C71-A0E7-050ED7F3B8B3,ror:01ryk1543,University of Southampton,education,lead,Southampton,GB,50.90395,-1.40428
+fashion_textiles,8BCBC6B7-37A7-4FB6-A060-00EF4A22B3CA,ror:03yghzc09,University of Exeter,education,lead,Exeter,GB,50.7236,-3.52751
+fashion_textiles,8BEE125A-EFDF-4BBD-8492-80039BA6E04D,local:makepeace-botanics,Makepeace Botanics Ltd,company,lead,,,,
+fashion_textiles,8C3A0A56-020B-472D-B538-0638B999668C,ror:013meh722,University of Cambridge,education,lead,Cambridge,GB,52.2,0.11667
+fashion_textiles,96923477-494C-4AE4-93C9-5827C1A2E0D1,local:petit-pli,Petit Pli Limited,company,lead,,,,
+fashion_textiles,9810A33F-FA1A-42D7-9027-BA5FA828C270,ror:024mrxd33,University of Leeds,education,lead,Leeds,GB,53.79648,-1.54785
+fashion_textiles,9A17F3DB-FFB3-4035-9A15-32314270FD0B,ror:02nwg5t34,University of the West of England,education,lead,Bristol,GB,51.45523,-2.59665
+fashion_textiles,9C1BD285-382B-478C-BFB9-370A886D89FB,ror:03ykbk197,University of Portsmouth,education,lead,Portsmouth,GB,50.79899,-1.09125
+fashion_textiles,9C5D8E6D-5CDB-41AC-860D-9AE9D3B25D20,local:birl-technology,Birl Technology Ltd,company,lead,,,,
+fashion_textiles,9CAC0919-2DB4-499C-B71E-84154830FA8E,local:circulariti,Circulariti Ltd,company,lead,,,,
+fashion_textiles,9D04F81E-56AE-41D6-9C0F-B47768BF2CFB,local:nanoloom,Nanoloom Limited,company,lead,,,,
+fashion_textiles,A15AADE9-8D9B-4029-9877-01CCF9608265,ror:01nrxwf90,University of Edinburgh,education,lead,Edinburgh,GB,55.95206,-3.19648
+fashion_textiles,A6920760-E6AF-478F-BADC-33104E8DCE32,local:inheriting-earth,Inheriting Earth Limited,company,lead,,,,
+fashion_textiles,A6920760-E6AF-478F-BADC-33104E8DCE32,local:beko,Beko PLC,company,participant,,,,
+fashion_textiles,A6920760-E6AF-478F-BADC-33104E8DCE32,local:jndc,Jndc Limited,company,participant,,,,
+fashion_textiles,A6920760-E6AF-478F-BADC-33104E8DCE32,ror:00vtgdb53,University of Glasgow,education,participant,Glasgow,GB,55.86515,-4.25763
+fashion_textiles,A8B7ED37-3F06-490A-B981-01597BA66AE5,ror:01ryk1543,University of Southampton,education,lead,Southampton,GB,50.90395,-1.40428
+fashion_textiles,AB77916D-FD7B-4BD5-9183-F24B32B906D9,local:university-arts-london,University of Arts London,education,lead,,,,
+fashion_textiles,ACAE6135-5BB3-454A-A25E-22F8B0EFD781,ror:01tgmhj36,Coventry University,education,lead,Coventry,GB,52.40656,-1.51217
+fashion_textiles,AD7B7F71-18DF-4C68-8C54-C92E6FAF089C,local:epoch-biodesign,Epoch Biodesign Ltd,company,lead,,,,
+fashion_textiles,ADE85EF6-FBC9-4875-9204-357540A06042,ror:041kmwe10,Imperial College London,education,lead,London,GB,51.50853,-0.12574
+fashion_textiles,AE9B007F-0558-4D09-B025-A3425A01EA76,local:laundre-holdings,Laundre Holdings Ltd,company,lead,,,,
+fashion_textiles,B03C9B10-A0D3-4095-AF21-D501281CE7AD,local:thelittleloop,Thelittleloop,company,lead,,,,
+fashion_textiles,B49242CA-FD84-45B9-AB33-241EEA24DEB6,ror:05j0ve876,Aston University,education,lead,Birmingham,GB,52.48142,-1.89983
+fashion_textiles,B52CB1B9-CF02-4214-9D83-60CD258E0F34,ror:03ykbk197,University of Portsmouth,education,lead,Portsmouth,GB,50.79899,-1.09125
+fashion_textiles,B6A9AA68-BD61-40A4-9F00-A8F4B181C7A8,ror:01bat0e72,Impact Solutions (United Kingdom),company,lead,Grangemouth,GB,56.01141,-3.72183
+fashion_textiles,B6A9AA68-BD61-40A4-9F00-A8F4B181C7A8,ror:01nrxwf90,University of Edinburgh,education,participant,Edinburgh,GB,55.95206,-3.19648
+fashion_textiles,BAEA3E49-3FE6-498E-90E1-02B4ADD32D2A,ror:02hstj355,Manchester Metropolitan University,education,lead,Manchester,GB,53.48095,-2.23743
+fashion_textiles,BB5A3A00-B9F1-41E2-9CFA-B8E6EB4FCB0B,local:struclock,Struclock Limited,company,lead,,,,
+fashion_textiles,C0B245C8-0757-497E-9D82-340F4FC47C74,ror:00n3w3b69,University of Strathclyde,education,lead,Glasgow,GB,55.86515,-4.25763
+fashion_textiles,C12C9BC2-2419-42F7-BDB5-91DF7B3ACC66,local:newcastle-university,Newcastle University,education,lead,,,,
+fashion_textiles,C2B11982-EC16-47F6-9EE9-1FD0BDE2EBE5,local:tera-mira,Tera Mira Ltd,company,lead,,,,
+fashion_textiles,C38CA415-65F2-4BB3-9251-B7A4672B243D,local:madeby-planet-earth,Madeby Planet Earth Ltd,company,lead,,,,
+fashion_textiles,C448D123-D285-4C96-8BC2-A26483815F6A,local:give-your-best-c-i-c,Give Your Best C.I.C.,nonprofit,lead,,,,
+fashion_textiles,C47A38A8-F411-471D-9FA8-903B0EFB5CA8,ror:027m9bs27,University of Manchester,education,lead,Manchester,GB,53.48095,-2.23743
+fashion_textiles,C73FF997-214F-4CEA-8C92-62671B004A0A,local:borro-it,Borro It Ltd,company,lead,,,,
+fashion_textiles,CA2E9EFC-AE35-47A0-AB23-720CBD3D2AC9,ror:00t67pt25,Birmingham City University,education,lead,Birmingham,GB,52.48142,-1.89983
+fashion_textiles,CA910A03-464F-4A19-9B23-296A301845A0,local:circulogic,Circulogic Limited,company,lead,,,,
+fashion_textiles,CBD635CD-D6B4-4303-8F74-C63985BCA54A,ror:01nrxwf90,University of Edinburgh,education,lead,Edinburgh,GB,55.95206,-3.19648
+fashion_textiles,CCA3DADE-0ED0-4E69-83D2-54984BA3C448,ror:00vtgdb53,University of Glasgow,education,lead,Glasgow,GB,55.86515,-4.25763
+fashion_textiles,CD4A6816-6D66-4C7F-9C3A-801BECBAE9C8,ror:002h8g185,University of Bath,education,lead,Bath,GB,51.3751,-2.36172
+fashion_textiles,D1664B03-CF83-4E59-BBEA-C0C51C113B0B,ror:04mghma93,Heriot-Watt University,education,lead,Edinburgh,GB,55.95206,-3.19648
+fashion_textiles,D1EAAECC-5F35-46DF-A139-9A830643E2D6,ror:05j0ve876,Aston University,education,lead,Birmingham,GB,52.48142,-1.89983
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:fashion-textile-association,UK Fashion and Textile Association Ltd,company,lead,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:alex-begg-group,Alex Begg Group Limited,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:camira-fabrics,Camira Fabrics Limited,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:circle-8-textile-ecosystems,Circle-8 Textile Ecosystems Limited,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:culimeta-saveguard,Culimeta-Saveguard Limited,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:ibm,IBM Limited,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:marks-spencer,Marks and Spencer P.L.C.,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,ror:022283x63,Oxfam,nonprofit,participant,Oxford,GB,51.75222,-1.25596
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:pangaia-materials-science,Pangaia Materials Science Limited,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:reskinned-resources,Reskinned Resources Limited,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:salvation-army-trading-company,Salvation Army Trading Company Limited,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:shred-station,Shred Station Limited,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:tesco,Tesco PLC,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,ror:04x62fc64,Textile Recycling Association,nonprofit,participant,Maidstone,GB,51.26667,0.51667
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:textile-recycling-international,Textile Recycling International Ltd,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:textile-recycling-international-newco,Textile Recycling International Newco Limited,company,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:manufacturing-technology-centre,The Manufacturing Technology Centre Limited,nonprofit,participant,,,,
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,ror:00fa1k613,Wrap (United Kingdom),company,participant,Banbury,GB,52.0632,-1.34222
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,ror:05t1h8f27,University of Huddersfield,education,participant,Huddersfield,GB,53.64904,-1.78416
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,ror:024mrxd33,University of Leeds,education,participant,Leeds,GB,53.79648,-1.54785
+fashion_textiles,DA85E0AC-85A4-4575-8BC6-5D2F002068DF,local:worn-again-technologies,Worn Again Technologies Limited,company,participant,,,,
+fashion_textiles,DE72B19D-E453-4ACF-8AC1-6EA8768F3879,local:rwrk-studio,Rwrk Studio Ltd,company,lead,,,,
+fashion_textiles,E347FF19-5D30-4A87-BC2E-6462E282697C,local:chip-s-board,CHIP[S] Board Ltd,company,lead,,,,
+fashion_textiles,F1FE0141-D148-419F-8E60-408EB569B206,ror:049e6bc10,Northumbria University,education,lead,Newcastle upon Tyne,GB,54.97328,-1.61396
+fashion_textiles,F68FB0EE-A355-4F80-8902-15D4EB94EC67,local:satellite-labs,Satellite Labs Ltd,company,lead,,,,
+fashion_textiles,F6D4DCFF-44B8-40C5-94FF-248D154DDCB6,local:chanodil,Chanodil Ltd,company,lead,,,,
+fashion_textiles,F72DDAFE-5488-47D9-9D51-9EAF279A8807,ror:02wn5qz54,University of St Andrews,education,lead,St Andrews,GB,56.33871,-2.79902
+fashion_textiles,F78F5769-D82B-493D-838D-C5BBB253BFE3,local:biophilica,Biophilica Ltd,company,lead,,,,
+fashion_textiles,FDA07331-23CE-4FB7-A87C-E6B218D45BA1,ror:01egahc47,Royal College of Art,education,lead,London,GB,51.50853,-0.12574
+fashion_textiles,FE5A1890-7A79-4618-8AF8-BF95C1C32E17,local:compound-footwear,Compound Footwear Ltd,company,lead,,,,
+fashion_textiles,FF342A7A-14C9-43D9-A4D7-6347A78D70FA,local:commercial,Commercial Limited,company,lead,,,,
+fashion_textiles,FF342A7A-14C9-43D9-A4D7-6347A78D70FA,local:just-hire,Just Hire UK Limited,company,participant,,,,
+fashion_textiles,FF342A7A-14C9-43D9-A4D7-6347A78D70FA,local:places-for-people-group,Places for People Group Limited,company,participant,,,,
+construction_demolition,01CB4A3F-5150-41A5-BAD3-20676CFCD998,local:heyne-tillett-steel,Heyne Tillett Steel Ltd,company,lead,,,,
+construction_demolition,02BA6D84-EB1B-4D83-B932-93B454471E71,local:struclock,Struclock Limited,company,lead,,,,
+construction_demolition,0430F793-2946-4154-825C-72A23516801A,local:london-borough-newham,London Borough of Newham,government,lead,,,,
+construction_demolition,04BCF4C5-7F91-4B14-A3C6-4E5A54F6EE9A,local:ans-group-europe,Ans Group (Europe) LLP,company,lead,,,,
+construction_demolition,05A108AC-7E2E-44A9-804D-CA0FD1951DDE,ror:027m9bs27,University of Manchester,education,lead,Manchester,GB,53.48095,-2.23743
+construction_demolition,0622E772-E238-4B08-B050-75B12452B56B,local:seastex,Seastex Ltd,company,lead,,,,
+construction_demolition,0927BDAB-0FE7-4A83-BF3A-202CB1210B95,local:de-graft-management,De Graft Management Ltd,company,lead,,,,
+construction_demolition,0927BDAB-0FE7-4A83-BF3A-202CB1210B95,local:pure-planet-recyclers,Pure Planet Recyclers Ltd,company,participant,,,,
+construction_demolition,0927BDAB-0FE7-4A83-BF3A-202CB1210B95,local:vertex-hub-group,Vertex Hub Group Limited,company,participant,,,,
+construction_demolition,0B6A2F38-E9A6-46A4-93CC-0C7F3E65E541,local:low-carbon-materials,Low Carbon Materials Limited,company,lead,,,,
+construction_demolition,0C33ACDF-7AFB-4E08-89AC-6364771CEACF,ror:02jx3x895,University College London,education,lead,London,GB,51.50853,-0.12574
+construction_demolition,0C6CD32D-CD6C-48B7-94F8-B6F62CC28288,ror:02wn5qz54,University of St Andrews,education,lead,St Andrews,GB,56.33871,-2.79902
+construction_demolition,0C86F696-DB46-4ED7-A81F-02E5A814E8E7,local:neal-soil-suppliers,Neal Soil Suppliers Ltd.,company,lead,,,,
+construction_demolition,0C86F696-DB46-4ED7-A81F-02E5A814E8E7,ror:03z28gk75,Teesside University,education,participant,Middlesbrough,GB,54.57623,-1.23483
+construction_demolition,0CF1C0FF-1675-406C-A87C-814CAC5A765E,ror:024mrxd33,University of Leeds,education,lead,Leeds,GB,53.79648,-1.54785
+construction_demolition,0D1B95A7-04B8-4144-AB8E-803155AF3860,ror:013meh722,University of Cambridge,education,lead,Cambridge,GB,52.2,0.11667
+construction_demolition,0DD1A513-7345-4021-85A0-81F9FCCF6860,ror:05cncd958,Cranfield University,education,lead,Cranfield,GB,52.06869,-0.60884
+construction_demolition,0FB915DA-F718-4C40-B6D5-3FB23987DE26,local:material-index,Material Index Ltd,company,lead,,,,
+construction_demolition,13FDEAE0-B9BF-4239-8234-F305C38F1956,local:materials-processing-institute,Materials Processing Institute,nonprofit,lead,,,,
+construction_demolition,1456EDBF-823A-4C9B-B91E-CF71549AA36B,local:alliance-for-sustainable-building-products,The Alliance for Sustainable Building Products Limited,company,lead,,,,
+construction_demolition,1456EDBF-823A-4C9B-B91E-CF71549AA36B,local:cleveland-steel-tubes,Cleveland Steel & Tubes Limited,company,participant,,,,
+construction_demolition,1456EDBF-823A-4C9B-B91E-CF71549AA36B,local:national-federation-demolition-contractors,National Federation of Demolition Contractors LIMITED(THE),company,participant,,,,
+construction_demolition,15767F1B-FCBF-4026-A41E-35638CF428E7,local:recycl8,Recycl8 Limited,company,lead,,,,
+construction_demolition,15E7F5B5-9E37-4458-9A39-156087E84078,ror:00dn4t376,Brunel University of London,education,lead,London,GB,51.50853,-0.12574
+construction_demolition,166D8AF1-FAA4-4387-AD1F-A49065F1868D,ror:02nwg5t34,University of the West of England,education,lead,Bristol,GB,51.45523,-2.59665
+construction_demolition,174E825B-AF02-484C-9976-683B3AB2F0E6,local:vundahaus,Vundahaus Ltd,company,lead,,,,
+construction_demolition,17EE49AD-1361-4AAE-97C2-FAAABF56C459,ror:05krs5044,University of Sheffield,education,lead,Sheffield,GB,53.38297,-1.4659
+construction_demolition,180DB119-3C9B-4595-B8A8-61E9DF6E1533,ror:01yp9g959,University of Ulster,education,lead,Coleraine,GB,55.13333,-6.66667
+construction_demolition,18B90AFF-F0B0-4C38-8D0D-7ADDA6F6793E,ror:024mrxd33,University of Leeds,education,lead,Leeds,GB,53.79648,-1.54785
+construction_demolition,1D0DFCDF-B00F-47EC-A6A5-E4D417846F5E,ror:05krs5044,University of Sheffield,education,lead,Sheffield,GB,53.38297,-1.4659
+construction_demolition,1D7947D1-A094-4EC6-B0E6-44053F2C6F5F,ror:01nrxwf90,University of Edinburgh,education,lead,Edinburgh,GB,55.95206,-3.19648
+construction_demolition,1E2F252C-2D1A-4267-83F8-358D7EEACD17,local:highland-design-engineering,Highland Design Engineering Limited,company,lead,,,,
+construction_demolition,20D5D262-27C6-4BC0-9DA9-A746D62AA5C7,ror:006jb1a24,Bangor University,education,lead,Bangor,GB,53.22752,-4.12936
+construction_demolition,21A45C5C-29D8-473F-9298-87EFD3AE8E4B,local:repic,Repic Limited,company,lead,,,,
+construction_demolition,221EBE9B-B82B-4C94-BF9B-A39D79DA9A88,local:hubl,Hubl Limited,company,lead,,,,
+construction_demolition,236FCDA1-9AA5-48B5-BDD7-3766E5F8F988,local:newcastle-university,Newcastle University,education,lead,,,,
+construction_demolition,23D5D3E7-832C-4778-91C5-12F2112AD151,local:nmad,Nmad Ltd,company,lead,,,,
+construction_demolition,23E421D1-E7D4-4291-BAD9-25156A8DA990,local:pennog,Pennog Limited,company,lead,,,,
+construction_demolition,23E421D1-E7D4-4291-BAD9-25156A8DA990,ror:006jb1a24,Bangor University,education,participant,Bangor,GB,53.22752,-4.12936
+construction_demolition,23E421D1-E7D4-4291-BAD9-25156A8DA990,local:scottish-shellfish-marketing-group,Scottish Shellfish Marketing Group,unknown,participant,,,,
+construction_demolition,241BFD19-375C-4344-82AE-5F96805DF8A1,local:composite-designers,Composite Designers Ltd,company,lead,,,,
+construction_demolition,24F59F17-63EC-45F1-B774-71B28DEEE002,local:helix8,Helix8 Ltd,company,lead,,,,
+construction_demolition,261BBBC7-59B6-4D04-A42B-70F21375029B,ror:013meh722,University of Cambridge,education,lead,Cambridge,GB,52.2,0.11667
+construction_demolition,29080695-F33B-49C9-A439-D0E600AE10EE,local:struclock,Struclock Limited,company,lead,,,,
+construction_demolition,2954E0EA-2009-49F4-BD2B-B552FEEF8BCF,ror:013meh722,University of Cambridge,education,lead,Cambridge,GB,52.2,0.11667
+construction_demolition,2A482E32-A002-435C-8918-90E9D19B567B,local:agreka-build,Agreka Build Ltd,company,lead,,,,
+construction_demolition,2A887E21-7BEF-4E41-9C90-6F327D26C2E6,local:grand-bequest,Grand Bequest Ltd,company,lead,,,,
+construction_demolition,2C0747C6-5C62-4297-9E5C-8A0544109C61,ror:049e6bc10,Northumbria University,education,lead,Newcastle upon Tyne,GB,54.97328,-1.61396
+construction_demolition,2C9D9BEE-3030-4F61-BE73-6220C5C20941,ror:01tgmhj36,Coventry University,education,lead,Coventry,GB,52.40656,-1.51217
+construction_demolition,2C9DA768-BCD7-4EC4-B0C8-16CCCB3BBA83,ror:01ryk1543,University of Southampton,education,lead,Southampton,GB,50.90395,-1.40428
+construction_demolition,2D57B7F5-7EA7-4457-BE3C-E4EF9036239B,ror:03zjvnn91,Edinburgh Napier University,education,lead,Edinburgh,GB,55.95206,-3.19648
+construction_demolition,2E748259-11C2-41DF-9CB1-245739C1DAAE,local:newcastle-university,Newcastle University,education,lead,,,,
+construction_demolition,302AE478-05AA-4EE4-ACDA-54B96EA0EA56,local:cde-global,Cde Global Limited,company,lead,,,,
+construction_demolition,309EC800-5B24-4F12-BD13-4940CB82A146,local:skanska,Skanska UK PLC,company,lead,,,,
+construction_demolition,33004FE3-8185-40D6-8D41-BDA1D99A5959,ror:00t67pt25,Birmingham City University,education,lead,Birmingham,GB,52.48142,-1.89983
+construction_demolition,331BAB6B-A4E6-44A1-AF63-C579D837817E,local:reusefully,Reusefully Limited,company,lead,,,,
+construction_demolition,331BAB6B-A4E6-44A1-AF63-C579D837817E,local:cambridge-sustainable-design,Cambridge Sustainable Design,company,participant,,,,
+construction_demolition,331BAB6B-A4E6-44A1-AF63-C579D837817E,local:salvo,Salvo Ltd,company,participant,,,,
+construction_demolition,331BAB6B-A4E6-44A1-AF63-C579D837817E,local:sustenic,Sustenic Limited,company,participant,,,,
+construction_demolition,33860B68-0327-4B94-9BBD-9A83FF5FEE42,local:i3d-robotics,I3d Robotics Ltd,company,lead,,,,
+construction_demolition,341C276D-F054-4203-8240-2E9408C81464,ror:04zfme737,Liverpool John Moores University,education,lead,Liverpool,GB,53.41058,-2.97794
+construction_demolition,3AA9F9E4-8EEA-427C-A5BD-BA526DD19161,local:city-centre-containers,City Centre Containers Limited,company,lead,,,,
+construction_demolition,3AA9F9E4-8EEA-427C-A5BD-BA526DD19161,ror:04zfme737,Liverpool John Moores University,education,participant,Liverpool,GB,53.41058,-2.97794
+construction_demolition,3AE8297E-3EEC-49B5-AC36-E5C3D8ADA9AA,local:white-frog-publishing,White Frog Publishing Limited,company,lead,,,,
+construction_demolition,3AE8297E-3EEC-49B5-AC36-E5C3D8ADA9AA,ror:04ycpbx82,University of Westminster,education,participant,London,GB,51.50853,-0.12574
+construction_demolition,3B06C1B9-E36D-4122-9501-758138A6FABB,ror:04f2nsd36,Lancaster University,education,lead,Lancaster,GB,54.04649,-2.79988
+construction_demolition,3C9B8880-92FF-4824-8688-ADC574CF1C4A,ror:01ee9ar58,University of Nottingham,education,lead,Nottingham,GB,52.9536,-1.15047
+construction_demolition,3D4D6946-8CC0-421F-85DF-DE816A535B16,ror:03kk7td41,Cardiff University,education,lead,Cardiff,GB,51.48,-3.18
+construction_demolition,3F026DFE-CE07-43C1-9AB0-8AE2A2B1FC5C,local:kole-software,Kole Software Limited,company,lead,,,,
+construction_demolition,40797D60-D11A-4CFC-A0CD-9079B300097E,ror:010jbqd54,University of Lancashire,education,lead,Preston,GB,53.76282,-2.70452
+construction_demolition,41443EFB-851F-4111-80B9-059E8B659B8B,local:material-index,Material Index Ltd,company,lead,,,,
+construction_demolition,426FB72D-CBA1-466B-AFB0-A735048E18EF,ror:05krs5044,University of Sheffield,education,lead,Sheffield,GB,53.38297,-1.4659
+construction_demolition,43262BF7-ABD5-404F-992C-83ED2B58D99E,local:material-cultures,Material Cultures Ltd,company,lead,,,,
+construction_demolition,44BE45A1-CEC9-40CB-931D-D3C575F6D969,ror:01tmqtf75,University of Salford,education,lead,Salford,GB,53.48771,-2.29042
+construction_demolition,4596CC55-FE06-425C-85DB-2B09B5A70923,ror:013meh722,University of Cambridge,education,lead,Cambridge,GB,52.2,0.11667
+construction_demolition,479A9F80-FA4B-4949-800C-EA9A7B2FFE3C,ror:03kk7td41,Cardiff University,education,lead,Cardiff,GB,51.48,-3.18
+construction_demolition,49AA484B-943A-4149-B3E3-8A940BC3A4C5,ror:03zjvnn91,Edinburgh Napier University,education,lead,Edinburgh,GB,55.95206,-3.19648
+construction_demolition,4B9693E9-D27A-40A3-B587-7E5D061E1E4D,local:zero-waste-works,Zero Waste Works Limited,company,lead,,,,
+construction_demolition,4B9693E9-D27A-40A3-B587-7E5D061E1E4D,ror:019wt1929,Sheffield Hallam University,education,participant,Sheffield,GB,53.38297,-1.4659
+construction_demolition,4E89F8B6-F7AF-4B3F-B868-5D18433F72D0,local:lecycle,Lecycle Ltd,company,lead,,,,
+construction_demolition,511D57E3-5E2A-4DB3-909F-CB6AC87B517F,ror:03kk7td41,Cardiff University,education,lead,Cardiff,GB,51.48,-3.18
+construction_demolition,51FD967C-05AC-475E-9703-C6F27F761138,local:lurtis,Lurtis Limited,company,lead,,,,
+construction_demolition,54DB5A18-C1C7-4D48-A1FB-DA5FCB2D5577,local:deakin-bio-hybrid-materials,Deakin Bio-Hybrid Materials Ltd,company,lead,,,,
+construction_demolition,54DC5448-FB59-416C-97A3-E591103BEF9D,ror:04xyxjd90,Nottingham Trent University,education,lead,Nottingham,GB,52.9536,-1.15047
+construction_demolition,55DB9F70-8322-4F70-BFC2-3E1580A9896B,local:cambond,Cambond Limited,company,lead,,,,
+construction_demolition,55DB9F70-8322-4F70-BFC2-3E1580A9896B,ror:006jb1a24,Bangor University,education,participant,Bangor,GB,53.22752,-4.12936
+construction_demolition,55DB9F70-8322-4F70-BFC2-3E1580A9896B,local:sappi-biotech,Sappi Biotech UK Ltd,company,participant,,,,
+construction_demolition,573F6C8F-D6E9-4C1B-A32E-F5B9D0490310,ror:05cncd958,Cranfield University,education,lead,Cranfield,GB,52.06869,-0.60884
+construction_demolition,5869E10C-765B-4BFC-982B-ED92C65B6917,ror:03yghzc09,University of Exeter,education,lead,Exeter,GB,50.7236,-3.52751
+construction_demolition,5A15820C-2E43-4F6D-8A57-8E03F6A0371D,local:cloud-cycle,Cloud Cycle Ltd.,company,lead,,,,
+construction_demolition,5A15820C-2E43-4F6D-8A57-8E03F6A0371D,local:concrete-mixology,Concrete Mixology Limited,company,participant,,,,
+construction_demolition,5CAF59C0-CC28-4463-AF1B-C9C5EDE68CAF,ror:013meh722,University of Cambridge,education,lead,Cambridge,GB,52.2,0.11667
+construction_demolition,5EE16228-E7E3-406D-A920-CD764694E4CC,ror:05krs5044,University of Sheffield,education,lead,Sheffield,GB,53.38297,-1.4659
+construction_demolition,60504EFD-3766-4CE3-A01B-61087DAB38F7,local:sundeala,Sundeala Limited,company,lead,,,,
+construction_demolition,60504EFD-3766-4CE3-A01B-61087DAB38F7,local:b-c2013,B&C2013 Limited,company,participant,,,,
+construction_demolition,60504EFD-3766-4CE3-A01B-61087DAB38F7,local:building-research-establishment,Building Research Establishment Limited,company,participant,,,,
+construction_demolition,6105CEEE-FDF9-473B-99DF-C3E7ECAE8147,ror:047fp1735,Mineral Products Association,nonprofit,lead,London,GB,51.50853,-0.12574
+construction_demolition,6105CEEE-FDF9-473B-99DF-C3E7ECAE8147,local:castle-cement,Castle Cement Limited,company,participant,,,,
+construction_demolition,6105CEEE-FDF9-473B-99DF-C3E7ECAE8147,local:forterra-building-products,Forterra Building Products Limited,company,participant,,,,
+construction_demolition,6105CEEE-FDF9-473B-99DF-C3E7ECAE8147,local:imerys-minerals,Imerys Minerals Limited,company,participant,,,,
+construction_demolition,6105CEEE-FDF9-473B-99DF-C3E7ECAE8147,local:tarmac-cement-lime,Tarmac Cement and Lime Limited,company,participant,,,,
+construction_demolition,6105CEEE-FDF9-473B-99DF-C3E7ECAE8147,ror:02jx3x895,University College London,education,participant,London,GB,51.50853,-0.12574
+construction_demolition,6105CEEE-FDF9-473B-99DF-C3E7ECAE8147,ror:03h2bxq36,University of Dundee,education,participant,Dundee,GB,56.46913,-2.97489
+construction_demolition,621767EB-A9F6-42BF-9075-6B06B8B6C230,ror:03kk7td41,Cardiff University,education,lead,Cardiff,GB,51.48,-3.18
+construction_demolition,62C894D0-09DB-48D6-AEBB-B926C21649AB,ror:03z28gk75,Teesside University,education,lead,Middlesbrough,GB,54.57623,-1.23483
+construction_demolition,630BC976-DB8B-4991-9208-5F1446A6212C,ror:00n3w3b69,University of Strathclyde,education,lead,Glasgow,GB,55.86515,-4.25763
+construction_demolition,64D63AB1-2F8E-4FA5-A8C0-C10EC139292D,ror:053fq8t95,Swansea University,education,lead,Swansea,GB,51.62079,-3.94323
+construction_demolition,6694E8B0-8421-4C8A-9138-4B8130DC8D8F,local:zero-waste-works,Zero Waste Works Limited,company,lead,,,,
+construction_demolition,66E390D9-ACE7-432B-B747-AAC9C65C0719,local:city-science-corporation,City Science Corporation Limited,company,lead,,,,
+construction_demolition,68ACD569-EA48-4023-991C-D2BF0F9075D1,local:novalia,Novalia Limited,company,lead,,,,
+construction_demolition,68ACD569-EA48-4023-991C-D2BF0F9075D1,local:building-research-establishment,Building Research Establishment Limited,company,participant,,,,
+construction_demolition,68ACD569-EA48-4023-991C-D2BF0F9075D1,local:halcrow-group,Halcrow Group Limited,company,participant,,,,
+construction_demolition,69A36B5A-6BA7-4DEC-97F9-943393129F05,local:ove-arup-partners,Ove Arup & Partners Limited,company,lead,,,,
+construction_demolition,69A8E2EF-4AFC-4B20-B12B-BB1232165C59,ror:053fq8t95,Swansea University,education,lead,Swansea,GB,51.62079,-3.94323
+construction_demolition,6B47527B-06FA-4BBA-BA99-F7FA0D708974,local:unit-9,Unit 9 Limited,company,lead,,,,
+construction_demolition,6B47527B-06FA-4BBA-BA99-F7FA0D708974,local:building-research-establishment,Building Research Establishment Limited,company,participant,,,,
+construction_demolition,6B47527B-06FA-4BBA-BA99-F7FA0D708974,ror:041kmwe10,Imperial College London,education,participant,London,GB,51.50853,-0.12574
+construction_demolition,6B47527B-06FA-4BBA-BA99-F7FA0D708974,local:mobibiz,Mobibiz Ltd,company,participant,,,,
+construction_demolition,6B47527B-06FA-4BBA-BA99-F7FA0D708974,local:reusefully,Reusefully Limited,company,participant,,,,
+construction_demolition,6B47527B-06FA-4BBA-BA99-F7FA0D708974,local:unit9-apps,Unit9 Apps Limited,company,participant,,,,
+construction_demolition,6D69AE52-50B0-4E9F-B77D-1894EC749EEB,local:mersey-fair-air,Mersey Fair Air Limited,company,lead,,,,
+construction_demolition,6D69AE52-50B0-4E9F-B77D-1894EC749EEB,local:kc3-concrete-equipment,Kc3 Concrete Equipment Limited,company,participant,,,,
+construction_demolition,6DFB28E2-1E3E-48CF-A608-10E6F24D55CB,local:grand-bequest,Grand Bequest Ltd,company,lead,,,,
+construction_demolition,6E12B85A-55AB-40B8-A1A0-4B50A117C560,local:zaha-hadid,Zaha Hadid Limited,company,lead,,,,
+construction_demolition,73B5EC3E-7A9D-4ABC-ACF3-E699CA7F74EF,local:nmad,Nmad Ltd,company,lead,,,,
+construction_demolition,744CE3A2-1807-473E-88E0-DCA04CA3EB93,local:professional-construction-strategies-group,Professional Construction Strategies Group Limited,company,lead,,,,
+construction_demolition,744CE3A2-1807-473E-88E0-DCA04CA3EB93,local:construction-products-association,Construction Products Association,nonprofit,participant,,,,
+construction_demolition,744CE3A2-1807-473E-88E0-DCA04CA3EB93,local:mk9-development,Mk9 Development Limited,company,participant,,,,
+construction_demolition,775D43FD-6A8B-4F52-BB76-8AB77FE204EA,ror:002h8g185,University of Bath,education,lead,Bath,GB,51.3751,-2.36172
+construction_demolition,786D5C47-69D8-49DE-BADD-7C8567376693,ror:05j0ve876,Aston University,education,lead,Birmingham,GB,52.48142,-1.89983
+construction_demolition,787ECE70-209F-4049-A4C3-61EB158F8F7F,local:gifted-studio,Gifted Studio Ltd,company,lead,,,,
+construction_demolition,78E79A14-430D-4A4E-BDC0-9359EB3271FA,ror:053fq8t95,Swansea University,education,lead,Swansea,GB,51.62079,-3.94323
+construction_demolition,795CC1A2-7C2E-485E-9C4B-FCF4D1A7088B,local:agreka-build,Agreka Build Ltd,company,lead,,,,
+construction_demolition,7ACEED8A-47AE-48D2-85C6-0823F48CD415,ror:027m9bs27,University of Manchester,education,lead,Manchester,GB,53.48095,-2.23743
+construction_demolition,7C17EAA5-C09A-4CFD-A434-2056A7821FAE,ror:05krs5044,University of Sheffield,education,lead,Sheffield,GB,53.38297,-1.4659
+construction_demolition,7CEAA1E7-27AE-4B1F-A14D-D7E93B1CD0A6,local:materiom,Materiom Limited,company,lead,,,,
+construction_demolition,7D043A30-DC4C-44DD-A2AC-2ACFCCA7223A,ror:01ryk1543,University of Southampton,education,lead,Southampton,GB,50.90395,-1.40428
+construction_demolition,7DBC7B78-D4EE-4880-AD24-6401280A92DA,ror:02jx3x895,University College London,education,lead,London,GB,51.50853,-0.12574
+construction_demolition,7DC0747F-B6BD-4041-8809-D4307AFABFA9,local:great-yarmouth-borough-council,Great Yarmouth Borough Council,government,lead,,,,
+construction_demolition,7E83ACFC-B57D-4C00-B146-42840309DC78,local:helionix-developments,Helionix Developments Limited,company,lead,,,,
+construction_demolition,80A26266-514B-4315-8B75-19E5BBBAE7DE,local:adaptavate,Adaptavate Limited,company,lead,,,,
+construction_demolition,80A26266-514B-4315-8B75-19E5BBBAE7DE,local:biorenewables-development-centre,The Biorenewables Development Centre Limited,nonprofit,participant,,,,
+construction_demolition,80A26266-514B-4315-8B75-19E5BBBAE7DE,ror:002h8g185,University of Bath,education,participant,Bath,GB,51.3751,-2.36172
+construction_demolition,81394854-C573-46E2-8563-F62D91A01A64,local:building-research-establishment,Building Research Establishment Limited,company,lead,,,,
+construction_demolition,82B8EF7B-76E0-4C6A-B91F-2C9F87D18984,local:day-group,Day Group Limited,company,lead,,,,
+construction_demolition,83517E91-F20C-42D2-86FE-030CDDD0793E,local:nazir-associates,Nazir Associates Ltd,company,lead,,,,
+construction_demolition,83517E91-F20C-42D2-86FE-030CDDD0793E,local:finishes-interiors-sector,Finishes and Interiors Sector Limited,company,participant,,,,
+construction_demolition,83517E91-F20C-42D2-86FE-030CDDD0793E,local:rasuta-energy,Rasuta Energy Ltd,company,participant,,,,
+construction_demolition,83517E91-F20C-42D2-86FE-030CDDD0793E,local:reusefully,Reusefully Limited,company,participant,,,,
+construction_demolition,83517E91-F20C-42D2-86FE-030CDDD0793E,ror:0267vjk41,University of Hertfordshire,education,participant,Hatfield,GB,51.76338,-0.22419
+construction_demolition,8834A905-3CC9-449C-8C6E-03602E576C71,local:newcastle-university,Newcastle University,education,lead,,,,
+construction_demolition,8A148257-795C-48FF-8AB5-E046E9CE4B54,local:ccell-renewables,Ccell Renewables Limited,company,lead,,,,
+construction_demolition,8A148257-795C-48FF-8AB5-E046E9CE4B54,local:alliance-for-sustainable-building-products,The Alliance for Sustainable Building Products Limited,company,participant,,,,
+construction_demolition,8BCBC6B7-37A7-4FB6-A060-00EF4A22B3CA,ror:03yghzc09,University of Exeter,education,lead,Exeter,GB,50.7236,-3.52751
+construction_demolition,8C99C005-E9B4-487A-9C35-4DE0032FEDA0,local:studio-skein,Studio Skein Ltd,company,lead,,,,
+construction_demolition,8C9A49F7-830E-4467-94B7-1EEBA0084F42,ror:03angcq70,University of Birmingham,education,lead,Birmingham,GB,52.48142,-1.89983
+construction_demolition,90E9CB34-F659-4F23-9753-7CE5259D8C5C,local:alliance-for-sustainable-building-products,The Alliance for Sustainable Building Products Limited,company,lead,,,,
+construction_demolition,90E9CB34-F659-4F23-9753-7CE5259D8C5C,local:cleveland-steel-tubes,Cleveland Steel & Tubes Limited,company,participant,,,,
+construction_demolition,90E9CB34-F659-4F23-9753-7CE5259D8C5C,local:cullinan-studio,Cullinan Studio Ltd,company,participant,,,,
+construction_demolition,90E9CB34-F659-4F23-9753-7CE5259D8C5C,local:ellis-moore-consulting-engineers,Ellis and Moore Consulting Engineers Ltd,company,participant,,,,
+construction_demolition,90E9CB34-F659-4F23-9753-7CE5259D8C5C,ror:05m5z4f19,Steel Construction Institute,other,participant,Ascot,GB,51.41082,-0.6748
+construction_demolition,914F6566-2F34-4DFD-9077-345BE664B42D,ror:02jx3x895,University College London,education,lead,London,GB,51.50853,-0.12574
+construction_demolition,91544E9F-4D77-4E3A-A787-3AEE1024DBF3,local:xeroc,Xeroc Ltd,company,lead,,,,
+construction_demolition,9337DB59-EEC9-47F0-AE58-CD1CDB5B33DD,local:540-world,540 World LLP,company,lead,,,,
+construction_demolition,93A16B4F-AE94-4877-9577-01F70AD60D7A,local:vector-companies-group,Vector Companies Group Limited,company,lead,,,,
+construction_demolition,93A16B4F-AE94-4877-9577-01F70AD60D7A,local:primex-plastics,Primex Plastics Limited,company,participant,,,,
+construction_demolition,95031D37-707B-4ECC-B9C7-16AF14725522,local:virtus-concrete-solutions,Virtus Concrete Solutions Limited,company,lead,,,,
+construction_demolition,95031D37-707B-4ECC-B9C7-16AF14725522,ror:04zfme737,Liverpool John Moores University,education,participant,Liverpool,GB,53.41058,-2.97794
+construction_demolition,9A8AD135-4201-4035-A60B-EADD3482559C,ror:05krs5044,University of Sheffield,education,lead,Sheffield,GB,53.38297,-1.4659
+construction_demolition,9C9693CB-09CC-42F5-961C-E37EE33A63A3,ror:041kmwe10,Imperial College London,education,lead,London,GB,51.50853,-0.12574
+construction_demolition,9C9AEC62-ECBF-402A-882C-2FA7FD7FD35A,ror:052gg0110,University of Oxford,education,lead,Oxford,GB,51.75222,-1.25596
+construction_demolition,9EE6B75A-BB61-484B-92B8-2F35853D9432,local:carbon-upcycling-technologies,Carbon Upcycling Technologies UK Ltd,company,lead,,,,
+construction_demolition,9EE6B75A-BB61-484B-92B8-2F35853D9432,local:cemex-operations,Cemex UK Operations Limited,company,participant,,,,
+construction_demolition,9EE6B75A-BB61-484B-92B8-2F35853D9432,local:glass-technology-services,Glass Technology Services,company,participant,,,,
+construction_demolition,9EE6B75A-BB61-484B-92B8-2F35853D9432,local:mkd32,Mkd32 Ltd,company,participant,,,,
+construction_demolition,9EF26A72-4824-4C13-BAFF-6CC26D60D86D,ror:053fq8t95,Swansea University,education,lead,Swansea,GB,51.62079,-3.94323
+construction_demolition,A1C27A5F-4CC5-482B-BDE0-E622F3413768,ror:04m01e293,University of York,education,lead,York,GB,53.95763,-1.08271
+construction_demolition,A20A46AD-7E6B-4B66-9B7B-42E6A16AF2CF,ror:05j0ve876,Aston University,education,lead,Birmingham,GB,52.48142,-1.89983
+construction_demolition,A66A3531-40A2-4793-80F0-B1018DD034AC,ror:02jx3x895,University College London,education,lead,London,GB,51.50853,-0.12574
+construction_demolition,A6C74F59-1D5A-4F25-8164-6892BA9DA8A2,ror:05ar5fy68,Innovate UK,government,lead,Swindon,GB,51.55797,-1.78116
+construction_demolition,A72B3F83-EA1D-4EDC-A159-23EDEDDD64FA,local:material-evolution,Material. Evolution Ltd.,company,lead,,,,
+construction_demolition,A7E2F794-ECD9-4960-9508-05D3D0649AB9,local:akerlof,Akerlof Ltd,company,lead,,,,
+construction_demolition,A7E2F794-ECD9-4960-9508-05D3D0649AB9,local:blue-phoenix,Blue Phoenix Limited,company,participant,,,,
+construction_demolition,A7E2F794-ECD9-4960-9508-05D3D0649AB9,local:carbon-upcycling-technologies,Carbon Upcycling Technologies UK Ltd,company,participant,,,,
+construction_demolition,A7E2F794-ECD9-4960-9508-05D3D0649AB9,local:marshalls,Marshalls PLC,company,participant,,,,
+construction_demolition,A7E2F794-ECD9-4960-9508-05D3D0649AB9,local:pce-group-holdings,P.C.E. Group Holdings Limited,company,participant,,,,
+construction_demolition,A7E2F794-ECD9-4960-9508-05D3D0649AB9,local:recycl8,Recycl8 Limited,company,participant,,,,
+construction_demolition,A7E2F794-ECD9-4960-9508-05D3D0649AB9,ror:027m9bs27,University of Manchester,education,participant,Manchester,GB,53.48095,-2.23743
+construction_demolition,A8613C25-D08C-4D9B-9673-AD05C085C9E5,ror:05krs5044,University of Sheffield,education,lead,Sheffield,GB,53.38297,-1.4659
+construction_demolition,AB6BCBA3-197B-4547-B218-86F15403065A,local:green-lithium-refining,Green Lithium Refining Limited,company,lead,,,,
+construction_demolition,AB6BCBA3-197B-4547-B218-86F15403065A,local:3x6,3x6 Ltd,company,participant,,,,
+construction_demolition,AB6BCBA3-197B-4547-B218-86F15403065A,local:sol-environment,Sol Environment Limited,company,participant,,,,
+construction_demolition,AE1E46AB-912A-4A8E-BD6D-FF6BBF3D5990,ror:03kk7td41,Cardiff University,education,lead,Cardiff,GB,51.48,-3.18
+construction_demolition,AE3755E5-FC37-4D51-8FCF-6F22D53EA275,ror:024mrxd33,University of Leeds,education,lead,Leeds,GB,53.79648,-1.54785
+construction_demolition,B04D5301-FB87-4D3F-9F75-AA7E94C75F2F,ror:02vwnat91,London South Bank University,education,lead,London,GB,51.50853,-0.12574
+construction_demolition,B09B119D-5834-4110-AD59-B8CD92E7EA3D,local:wps-compliance-consulting,Wps Compliance Consulting Limited,company,lead,,,,
+construction_demolition,B09B119D-5834-4110-AD59-B8CD92E7EA3D,ror:01tgmhj36,Coventry University,education,participant,Coventry,GB,52.40656,-1.51217
+construction_demolition,B09B119D-5834-4110-AD59-B8CD92E7EA3D,local:sustainable-direction,Sustainable Direction Limited,company,participant,,,,
+construction_demolition,B09B119D-5834-4110-AD59-B8CD92E7EA3D,ror:02nwg5t34,University of the West of England,education,participant,Bristol,GB,51.45523,-2.59665
+construction_demolition,B0D813C7-0D8D-4371-9622-58E845DFB3FD,local:alliance-for-sustainable-building-products,The Alliance for Sustainable Building Products Limited,company,lead,,,,
+construction_demolition,B0D813C7-0D8D-4371-9622-58E845DFB3FD,local:cleveland-steel-tubes,Cleveland Steel & Tubes Limited,company,participant,,,,
+construction_demolition,B0D813C7-0D8D-4371-9622-58E845DFB3FD,local:isg,ISG Limited,company,participant,,,,
+construction_demolition,B0D813C7-0D8D-4371-9622-58E845DFB3FD,local:national-federation-demolition-contractors,National Federation of Demolition Contractors LIMITED(THE),company,participant,,,,
+construction_demolition,B225F0D3-4A8E-468A-98A1-90DC9E713E73,local:pennog,Pennog Limited,company,lead,,,,
+construction_demolition,B225F0D3-4A8E-468A-98A1-90DC9E713E73,ror:006jb1a24,Bangor University,education,participant,Bangor,GB,53.22752,-4.12936
+construction_demolition,B6561F99-9623-4C6A-9E71-FA88B3B82404,local:ecd-architects,ECD Architects,company,lead,,,,
+construction_demolition,B7909988-73B7-44F4-A85A-AFB6C6A732BB,ror:00t67pt25,Birmingham City University,education,lead,Birmingham,GB,52.48142,-1.89983
+construction_demolition,B8A96A81-15C0-41D8-8323-65BA0161CEB3,local:material-evolution,Material. Evolution Ltd.,company,lead,,,,
+construction_demolition,B8A96A81-15C0-41D8-8323-65BA0161CEB3,local:celsa-manufacturing,Celsa Manufacturing (UK) Limited,company,participant,,,,
+construction_demolition,BA97BB1B-A9CA-4CB1-A092-DE493F7245E7,ror:024mrxd33,University of Leeds,education,lead,Leeds,GB,53.79648,-1.54785
+construction_demolition,BAEA3E49-3FE6-498E-90E1-02B4ADD32D2A,ror:02hstj355,Manchester Metropolitan University,education,lead,Manchester,GB,53.48095,-2.23743
+construction_demolition,BB5A3A00-B9F1-41E2-9CFA-B8E6EB4FCB0B,local:struclock,Struclock Limited,company,lead,,,,
+construction_demolition,BB799A76-C9D9-400B-8CE5-89F5D00303C8,ror:00vs8d940,University of Bradford,education,lead,Bradford,GB,53.79391,-1.75206
+construction_demolition,BE0F8046-033F-476D-B272-353F3C63B5EC,ror:041kmwe10,Imperial College London,education,lead,London,GB,51.50853,-0.12574
+construction_demolition,BE3C50FF-5D91-44C5-B749-AAB923C5DE08,local:kenoteq,Kenoteq Ltd,company,lead,,,,
+construction_demolition,BE3C50FF-5D91-44C5-B749-AAB923C5DE08,local:cellucomp,Cellucomp Limited,company,participant,,,,
+construction_demolition,BE3C50FF-5D91-44C5-B749-AAB923C5DE08,ror:04mghma93,Heriot-Watt University,education,participant,Edinburgh,GB,55.95206,-3.19648
+construction_demolition,BE597581-8DBD-483B-98CE-23E75E9C886F,local:fiberight,Fiberight Limited,company,lead,,,,
+construction_demolition,BE597581-8DBD-483B-98CE-23E75E9C886F,ror:015m2p889,Aberystwyth University,education,participant,Aberystwyth,GB,52.41548,-4.08292
+construction_demolition,BE597581-8DBD-483B-98CE-23E75E9C886F,local:knauf-insulation,Knauf Insulation Limited,company,participant,,,,
+construction_demolition,BE597581-8DBD-483B-98CE-23E75E9C886F,ror:024mrxd33,University of Leeds,education,participant,Leeds,GB,53.79648,-1.54785
+construction_demolition,BF13B873-5918-4643-82AB-978C4C954560,ror:00dn4t376,Brunel University of London,education,lead,London,GB,51.50853,-0.12574
+construction_demolition,C6D2FA88-2EE5-487D-879E-3BB7403BA358,local:morgan-sindall-construction-infrastructure,Morgan Sindall Construction & Infrastructure Ltd,company,lead,,,,
+construction_demolition,C710DBBF-A110-4211-8E91-570A2BA41CB9,local:preoptima,Preoptima Ltd,company,lead,,,,
+construction_demolition,CAE4C1F4-FDAE-419D-A9D5-4F6BFDB44063,local:designworxuk,Designworxuk Ltd,company,lead,,,,
+construction_demolition,CB0C0499-82F5-44B5-B5A7-2E6550D80520,local:vector-companies-group,Vector Companies Group Limited,company,lead,,,,
+construction_demolition,CB0C0499-82F5-44B5-B5A7-2E6550D80520,local:wool-insulation-wales,Wool Insulation Wales Limited,company,participant,,,,
+construction_demolition,CD4A6816-6D66-4C7F-9C3A-801BECBAE9C8,ror:002h8g185,University of Bath,education,lead,Bath,GB,51.3751,-2.36172
+construction_demolition,CD728023-0DF5-41BD-824A-952DCC60500B,local:low-carbon-materials,Low Carbon Materials Limited,company,lead,,,,
+construction_demolition,CD954780-BDC3-4B16-A629-61A7C8F66856,ror:03angcq70,University of Birmingham,education,lead,Birmingham,GB,52.48142,-1.89983
+construction_demolition,CF2CD613-F605-467B-B9D5-3A988269A91D,local:i3d-robotics,I3d Robotics Ltd,company,lead,,,,
+construction_demolition,CF2CD613-F605-467B-B9D5-3A988269A91D,local:milne-research,Milne Research Limited,company,participant,,,,
+construction_demolition,CF2CD613-F605-467B-B9D5-3A988269A91D,local:tunnel-engineering-services,Tunnel Engineering Services (U.K.) Ltd.,company,participant,,,,
+construction_demolition,CF2CD613-F605-467B-B9D5-3A988269A91D,ror:05krs5044,University of Sheffield,education,participant,Sheffield,GB,53.38297,-1.4659
+construction_demolition,CFD97A89-4169-4A79-9FDA-457CEB9562FB,local:new-sustainable-building-model,New Sustainable Building Model Limited,company,lead,,,,
+construction_demolition,D104C525-8363-41B5-9AD1-44A21758B451,local:inotech,Inotech Ltd,company,lead,,,,
+construction_demolition,D1664B03-CF83-4E59-BBEA-C0C51C113B0B,ror:04mghma93,Heriot-Watt University,education,lead,Edinburgh,GB,55.95206,-3.19648
+construction_demolition,D4E66ED6-0B4E-4148-AEDC-45A10502E70F,ror:05krs5044,University of Sheffield,education,lead,Sheffield,GB,53.38297,-1.4659
+construction_demolition,D556A73F-748D-4E54-97DB-5DEB355A23F9,local:ncc-operations,Ncc Operations Limited,company,lead,,,,
+construction_demolition,D568D302-B543-4E2E-A92C-625E56CFDFD9,local:akerlof,Akerlof Ltd,company,lead,,,,
+construction_demolition,D568D302-B543-4E2E-A92C-625E56CFDFD9,local:forterra-building-products,Forterra Building Products Limited,company,participant,,,,
+construction_demolition,D568D302-B543-4E2E-A92C-625E56CFDFD9,local:pce-group-holdings,P.C.E. Group Holdings Limited,company,participant,,,,
+construction_demolition,D6B619C6-A35F-4D09-924B-49DED4FDCF3F,local:porcement,Porcement Limited,company,lead,,,,
+construction_demolition,D6B619C6-A35F-4D09-924B-49DED4FDCF3F,local:arc-marine,Arc Marine Ltd,company,participant,,,,
+construction_demolition,D6B619C6-A35F-4D09-924B-49DED4FDCF3F,local:paignton-tile-company,Paignton Tile Company Limited,company,participant,,,,
+construction_demolition,D6B619C6-A35F-4D09-924B-49DED4FDCF3F,ror:03yghzc09,University of Exeter,education,participant,Exeter,GB,50.7236,-3.52751
+construction_demolition,D7499001-C31D-4A03-94BE-3F193A7038EF,ror:027m9bs27,University of Manchester,education,lead,Manchester,GB,53.48095,-2.23743
+construction_demolition,D8A99C82-24A9-4C46-BA49-3F908B81262C,ror:01a77tt86,University of Warwick,education,lead,Coventry,GB,52.40656,-1.51217
+construction_demolition,DADD71F6-2B84-4A78-988C-0F22AB764F02,local:vistry-homes,Vistry Homes Limited,company,lead,,,,
+construction_demolition,DB756395-3573-404F-BCD7-B47FAD7BA832,ror:04vg4w365,Loughborough University,education,lead,Loughborough,GB,52.76667,-1.2
+construction_demolition,DF3F2230-3441-4AA1-96B2-8E62D5233A8D,ror:0267vjk41,University of Hertfordshire,education,lead,Hatfield,GB,51.76338,-0.22419
+construction_demolition,DFED29B6-B03C-40A9-9689-C62D2758058C,local:hatitech,Hatitech Ltd,company,lead,,,,
+construction_demolition,E1ABBD6B-5B28-4FC9-9C83-85B0B2E16E9E,ror:013meh722,University of Cambridge,education,lead,Cambridge,GB,52.2,0.11667
+construction_demolition,E71AFD27-5C1B-41DE-A259-EF1E75D0BFEA,ror:02jx3x895,University College London,education,lead,London,GB,51.50853,-0.12574
+construction_demolition,E75E2D9A-7D4B-4696-804B-A40145B1C671,local:edgetrix,Edgetrix (UK) Ltd,company,lead,,,,
+construction_demolition,E85DAFD4-703B-4A41-A2FC-C418CC52797B,local:alive-labs,Alive Labs Ltd,company,lead,,,,
+construction_demolition,E8B225A9-DB53-44AA-A6C1-904FC9F89AB4,ror:01egahc47,Royal College of Art,education,lead,London,GB,51.50853,-0.12574
+construction_demolition,E9A5A90F-EADC-444D-8071-471C99DBEA34,ror:05krs5044,University of Sheffield,education,lead,Sheffield,GB,53.38297,-1.4659
+construction_demolition,EC99CDBC-AC6D-480B-A6B7-9400ABF59FD7,local:sm8rt,Sm8rt Ltd,company,lead,,,,
+construction_demolition,ED239EA2-D21E-46D4-A26E-BBB8237972F6,ror:049e6bc10,Northumbria University,education,lead,Newcastle upon Tyne,GB,54.97328,-1.61396
+construction_demolition,EE7F8FEF-FC73-4BF2-8A30-B9A7FA92CF10,ror:027m9bs27,University of Manchester,education,lead,Manchester,GB,53.48095,-2.23743
+construction_demolition,EEAA7AB0-243B-48A8-8BE2-66CB6B54AB72,local:axtera-innovations,Axtera Innovations Ltd,company,lead,,,,
+construction_demolition,EEAA7AB0-243B-48A8-8BE2-66CB6B54AB72,local:k2-consultancy,K2 Consultancy Limited,company,participant,,,,
+construction_demolition,F117BD09-21E3-46A4-BD46-48416A3F7A22,ror:0524sp257,University of Bristol,education,lead,Bristol,GB,51.45523,-2.59665
+construction_demolition,F434CBEB-A4DB-4920-96AB-4CA4345EE915,local:bimbox-associates,Bimbox Associates Limited,company,lead,,,,
+construction_demolition,F7776434-6884-42DD-8E00-C590AEC74000,local:material-index,Material Index Ltd,company,lead,,,,
+construction_demolition,F96A52D1-3A94-428B-807B-36ABAE35D7C6,ror:01nrxwf90,University of Edinburgh,education,lead,Edinburgh,GB,55.95206,-3.19648
+construction_demolition,FBB9C0D3-69FF-4164-80E3-5F5D97992108,local:buildingsmart-international,Buildingsmart International Limited,company,lead,,,,
+construction_demolition,FE52EDBE-1C09-4E01-AB75-27549184CC60,ror:04mghma93,Heriot-Watt University,education,lead,Edinburgh,GB,55.95206,-3.19648
+construction_demolition,FFCB8789-3AB1-4806-90DB-3CEDBB516962,local:vm-systems,Vm Systems Limited,company,lead,,,,
